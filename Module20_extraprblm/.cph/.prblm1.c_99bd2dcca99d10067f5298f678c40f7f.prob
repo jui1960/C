@@ -1,0 +1,1 @@
+{"name":"Local: prblm1","url":"e:\\Module20_extraprblm\\prblm1.c","tests":[{"id":1748012845243,"input":"62524","output":"yes"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Module20_extraprblm\\prblm1.c","group":"local","local":true}

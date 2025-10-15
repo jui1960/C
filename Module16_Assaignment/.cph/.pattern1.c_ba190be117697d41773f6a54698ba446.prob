@@ -1,0 +1,1 @@
+{"name":"Local: pattern1","url":"e:\\Module16_Assaignment\\pattern1.c","tests":[{"id":1746780751979,"input":"5","output":"    1\n   21\n  321\n 4321\n54321"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Module16_Assaignment\\pattern1.c","group":"local","local":true}

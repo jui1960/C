@@ -1,0 +1,1 @@
+{"name":"Local: simplePattern","url":"e:\\Module13_nestedLOOP\\simplePattern.c","tests":[{"id":1746338279772,"input":"5","output":"*\n**\n***\n****\n*****"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Module13_nestedLOOP\\simplePattern.c","group":"local","local":true}

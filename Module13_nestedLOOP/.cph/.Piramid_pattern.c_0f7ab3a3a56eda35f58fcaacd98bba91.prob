@@ -1,0 +1,1 @@
+{"name":"Local: Piramid_pattern","url":"e:\\Module13_nestedLOOP\\Piramid_pattern.c","tests":[{"id":1746368198889,"input":"5","output":"    *\n   ***\n  *****\n *******\n*********"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Module13_nestedLOOP\\Piramid_pattern.c","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: extrapractise!","url":"e:\\Module15_pointer\\extrapractise!.c","tests":[{"id":1746724762331,"input":"-7","output":"7"},{"id":1746724774964,"input":"7","output":"7"},{"id":1746724801740,"input":"5","output":"5"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Module15_pointer\\extrapractise!.c","group":"local","local":true}

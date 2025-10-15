@@ -1,0 +1,1 @@
+{"name":"Local: 12pattern","url":"e:\\Module13_nestedLOOP\\12pattern.c","tests":[{"id":1746373405936,"input":"3","output":"1\n1 2\n1 2 3"},{"id":1746373490837,"input":"4","output":"      1\n    1 2\n  1 2 3\n1 2 3 4"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Module13_nestedLOOP\\12pattern.c","group":"local","local":true}

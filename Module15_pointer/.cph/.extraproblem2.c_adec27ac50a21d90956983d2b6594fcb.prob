@@ -1,0 +1,1 @@
+{"name":"Local: extraproblem2","url":"e:\\Module15_pointer\\extraproblem2.c","tests":[{"id":1746725324623,"input":"hello","output":"5"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Module15_pointer\\extraproblem2.c","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: problm4","url":"e:\\Module16_Assaignment\\problm4.c","tests":[{"id":1746792762562,"input":"5\n5 4 3 1 2","output":"3"},{"id":1746792986869,"input":"1\n1","output":"0"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Module16_Assaignment\\problm4.c","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: no return_parameter","url":"e:\\Module14_Function\\no return_parameter.c","tests":[{"id":1746459293562,"input":"10 10","output":"20"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Module14_Function\\no return_parameter.c","group":"local","local":true}

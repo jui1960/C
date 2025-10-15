@@ -1,0 +1,1 @@
+{"name":"Local: palindrome","url":"e:\\Module16_Assaignment\\palindrome.c","tests":[{"id":1746770395237,"input":"jui","output":"not plaindrome"},{"id":1746771666962,"input":"madam","output":"palindrome"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Module16_Assaignment\\palindrome.c","group":"local","local":true}

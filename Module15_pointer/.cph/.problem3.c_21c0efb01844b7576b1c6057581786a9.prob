@@ -1,0 +1,1 @@
+{"name":"Local: problem3","url":"e:\\Module15_pointer\\problem3.c","tests":[{"id":1746726185385,"input":"5\n1 5 4 10 2","output":"2"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Module15_pointer\\problem3.c","group":"local","local":true}
